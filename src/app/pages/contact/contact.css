@@ -1,0 +1,44 @@
+.contact-intro {
+  margin: 16px 0 15px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-item .label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.contact-item a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #2563eb;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile spacing */
+@media (max-width: 640px) {
+  .contact-inner {
+    padding: 48px 16px;
+  }
+}
